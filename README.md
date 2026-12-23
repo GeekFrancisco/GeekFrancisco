@@ -1,16 +1,16 @@
 # Francisco Pereira
 
-Desenvolvedor com foco em automacao, dados e aplicacoes web. Transformo processos manuais em solucoes automatizadas com Python e construo produtos web modernos.
+Desenvolvedor com foco em automação, dados e aplicações web. Transformo processos manuais em soluções automatizadas com Python e construo produtos web modernos.
 
 ## Tecnologias
-- Dados e automacao: Python, Pandas, integracao de APIs (Freshservice), geracao de relatorios (Excel/PDF)
+- Dados e automação: Python, Pandas, integração de APIs (Freshservice), geração de relatórios (Excel/PDF)
 - Web: React, TypeScript, Vite, Tailwind, Supabase
 - Ferramentas: Git, Docker, CI/CD (Railway/Render)
 
 ## Projetos em destaque
-- automated-video-generator - geracao automatica de videos (Shorts e longos) com narracao TTS, legendas sincronizadas e efeito Ken Burns.
-- snapru - plataforma SaaS de acessibilidade web com auditorias automatizadas (Playwright + axe-core) e relatorios de remediacao (WCAG 2.2 AA).
-- rhino - sistema de compliance empresarial com scoring, gestao documental, auditoria e dashboards multi-tenant.
+- automated-video-generator — geração automática de vídeos (Shorts e longos) com narração TTS, legendas sincronizadas e efeito Ken Burns.
+- snapru — plataforma SaaS de acessibilidade web com auditorias automatizadas (Playwright + axe-core) e relatórios de remediação (WCAG 2.2 AA).
+- rhino — sistema de compliance empresarial com scoring, gestão documental, auditoria e dashboards multi-tenant.
 
 ## Contato
 - GitHub: [@GeekFrancisco](https://github.com/GeekFrancisco)
